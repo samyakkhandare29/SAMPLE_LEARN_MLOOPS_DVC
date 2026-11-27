@@ -17,8 +17,8 @@ new_row_loc = {'sushma': 'gf1', 'Age': 20, 'City': 'City1'}
 df.loc[len(df.index)] = new_row_loc
 
 # Add a new row for V3
-# new_row_loc2 = {'Name': 'V3', 'Age': 30, 'City': 'City1'}
-# df.loc[len(df.index)] = new_row_loc2
+new_row_loc2 = {'anju': 'gf2', 'Age': 33, 'City': 'City2'}
+df.loc[len(df.index)] = new_row_loc2
 
 # Create data directory if it doesn't exist
 data_dir = 'data'

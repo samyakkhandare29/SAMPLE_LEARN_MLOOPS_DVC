@@ -22,3 +22,5 @@ dvc add data
 git commit git push 
 11) know make some changes in main.py append a new row in data check changes via as "dvc status"
 dvc status
+12)again dvc commit and dvc push
+13) then git and commit push (we are saving gf2)
