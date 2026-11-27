@@ -1,4 +1,18 @@
 1)create git repo and clone it
 2) craete code.py file and add some code in there 
 3) do git add comit push before inistalizing git dvc
+4) pip install dvc
+5) know inistalizing dvc
 
+6) now create s3 folder using commond mkdir s3
+7)know we do dvc add remote my s3
+"write commond 
+dvc remote add -d myremote s3
+enter 
+
+"
+8)next dvc add data
+dvc add data
+* **Step 6:** Run `dvc remote add -d myremote S3` to configure a default DVC remote (`myremote`) pointing to S3[cite: 2].
+* **Step 7:** Run `dvc add data/`. If `data/` was previously tracked by Git, DVC will prompt you to stop Git from tracking it using `git rm -r --cached 'data'` followed by `git commit -m "stop tracking data"` so DVC can manage it instead[cite: 2].
+* **Step 8:** Run `dvc add data/` again (which creates `data.dvc`), then stage the tracking files with `git add .gitignore data.dvc`[cite: 2].
