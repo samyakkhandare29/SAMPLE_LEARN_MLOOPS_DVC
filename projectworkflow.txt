@@ -1,0 +1,4 @@
+1)create git repo and clone it
+2) craete code.py file and add some code in there 
+3) do git add comit push before inistalizing git dvc
+
