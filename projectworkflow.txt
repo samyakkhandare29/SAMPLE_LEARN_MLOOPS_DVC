@@ -17,4 +17,8 @@ dvc add data
 * **Step 7:** Run `dvc add data/`. If `data/` was previously tracked by Git, DVC will prompt you to stop Git from tracking it using `git rm -r --cached 'data'` followed by `git commit -m "stop tracking data"` so DVC can manage it instead[cite: 2].
 * **Step 8:** Run `dvc add data/` again (which creates `data.dvc`), then stage the tracking files with `git add .gitignore data.dvc`[cite: 2].
 9) now dvc commit and then dvc push
+
 10) do git commit push to mark this stage as  first version of data
+git commit git push 
+11) know make some changes in main.py append a new row in data check changes via as "dvc status"
+dvc status
